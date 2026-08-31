@@ -1,29 +1,29 @@
-# 🎵 TikTok Video & Audio Downloader
+#  TikTok Video & Audio Downloader
 
-Aplikasi web modern, cepat, dan responsif untuk mengunduh video TikTok tanpa watermark (MP4) serta mengekstrak audio (MP3) secara gratis. Dibuat menggunakan **Next.js (App Router)**, **TypeScript**, dan **Tailwind CSS** dengan tampilan berdesain *Glassmorphism*.
+Aplikasi web modern, cepat, dan responsif untuk mengunduh video TikTok tanpa watermark (MP4) serta mengekstrak audio (MP3) secara gratis. Dibuat menggunakan Next.js (App Router), TypeScript, dan Tailwind CSS dengan tampilan berdesain Glassmorphism.
 [TikTok Downloader Preview](https://via.placeholder.com/800x400?text=TikTok+Downloader+Preview)
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
-- 🚀 **Tanpa Watermark**: Unduh video TikTok berkualitas HD tanpa watermark.
-- 🎵 **Ekstrak MP3**: Ambil dan unduh audio/musik dari video secara terpisah.
-- 🎨 **Desain Glassmorphism**: Antarmuka pengguna modern dengan latar belakang gradien dan efek blur transparan.
-- 📱 **Responsif Sepenuhnya**: Tampilan optimal di perangkat seluler, tablet, maupun desktop.
-- ⚡ **Proses Cepat & Aman**: Memanfaatkan API Route Next.js sebagai backend proxy untuk keamanan dan pencegahan isu CORS.
+-  Tanpa Watermark: Unduh video TikTok berkualitas HD tanpa watermark.
+-  Ekstrak MP3: Ambil dan unduh audio/musik dari video secara terpisah.
+-  Desain Glassmorphism: Antarmuka pengguna modern dengan latar belakang gradien dan efek blur transparan.
+-  Responsif Sepenuhnya: Tampilan optimal di perangkat seluler, tablet, maupun desktop.
+-  Proses Cepat & Aman: Memanfaatkan API Route Next.js sebagai backend proxy untuk keamanan dan pencegahan isu CORS.
 
-## 🛠️ Teknologi yang Digunakan
+##  Teknologi yang Digunakan
 
-- **Framework**: [Next.js 14/15 (App Router)](https://nextjs.org/)
-- **Bahasa Pemrograman**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Deployment Platform**: [Vercel](https://vercel.com/)
+- Framework: [Next.js 14/15 (App Router)](https://nextjs.org/)
+- Bahasa Pemrograman: [TypeScript](https://www.typescriptlang.org/)
+- Styling: [Tailwind CSS](https://tailwindcss.com/)
+- Deployment Platform: [Vercel](https://vercel.com/)
 
-## 🚀 Cara Menjalankan Project di Lokal
+##  Cara Menjalankan Project di Lokal
 
 Ikuti langkah-langkah berikut untuk menjalankan project ini di komputer Anda:
 
 ### 1. Prasyarat
-Pastikan Anda sudah menginstal **Node.js** (versi 18.x atau yang lebih baru) dan **npm** di komputer Anda.
+Pastikan Anda sudah menginstal Node.js (versi 18.x atau yang lebih baru) dan npm di komputer Anda.
 
 ### 2. Clone Repositori
 git clone [https://github.com/username-anda/tiktok-downloader.git](https://github.com/username-anda/tiktok-downloader.git)
@@ -34,7 +34,7 @@ npm install
 npm run dev
 Buka browser Anda dan akses http://localhost:3000 untuk melihat hasilnya.
 
-📁 Struktur Folder Project
+ Struktur Folder Project
 Plaintext
 tiktok-downloader/
 ├── app/
